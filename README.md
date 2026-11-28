@@ -1,133 +1,53 @@
-# Hi there, I'm Vishal Singh 👋
+# Vishal Singh 👋
 
-<div align="center">
+**Final-year B.Tech Computer Engineering student (2027) · NMIMS Indore**  
+**Full-stack development · Applied AI/ML · Python · React · Backend systems**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishal-singh-441051348/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Viishall31)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishalsingh312005@gmail.com)
+I build web and mobile applications, work with machine-learning research pipelines, and enjoy turning technical ideas into usable software. I'm interested in **software engineering, full-stack, Python and AI/ML internships and early-career opportunities**.
 
-**Full-Stack Software Engineer | Machine Learning & Applied AI | Web & Mobile Systems**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishal-singh-441051348/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?logo=github&logoColor=white)](https://github.com/Viishall31?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:vishalsingh312005@gmail.com)
 
-*Passionate about architecting scalable web platforms, high-performance APIs, and data-driven intelligent systems.*
+## 🚀 Featured work
 
----
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [**NexTrade**](https://github.com/Viishall31/NexTrade) | Market-regime classification, out-of-sample evaluation, research dashboard and backtesting; results include documented limitations. [Dashboard](https://nextrade-vs1.streamlit.app/) | Python, Streamlit, HMM, deep learning |
+| [**AQI Guardian**](https://github.com/Viishall31/AQI-Guardian-AI-Powered-Air-Quality-Prediction-System) | AQI calculations, synthetic-data ML experiments, React dashboard, location and AI features | React, Flask, LightGBM |
+| [**N-IDS**](https://github.com/Viishall31/N-IDS) | Rule-based intrusion detection using **simulated** network events and a live dashboard | Python, Flask, SSE |
+| [**Mobile Chat**](https://github.com/Viishall31/mobile_chat) | Prototype chat application with account flows, messages and Socket.IO transport | Expo / React Native, Express, MongoDB |
+| [**Crypto Price Tracker**](https://github.com/Viishall31/crypto-price-tracker) | Redux state management and updating market tables with **simulated** prices | React, Redux Toolkit, Tailwind CSS |
+| [**Karuna Darpan NGO App**](https://github.com/Viishall31/Karuna-Darpan-NGO-APP) | Mobile application for community outreach | Flutter, Dart |
 
-</div>
+> Project descriptions distinguish demonstrations from production systems. Please see each repository for setup instructions, current implementation and limitations.
 
-## 🚀 About Me
+## 🧰 Technical skills
 
-- 💻 **Software Engineer** specializing in full-stack web architectures, machine learning workflows, and responsive cross-platform systems.
-- 🎓 Dedicated to clean code, test-driven development (TDD), modular system design, and automated CI/CD practices.
-- 🔭 Actively engineering quantitative trading systems, environmental AI predictors, and real-time frontend applications.
-- 🌱 Currently expanding my depth in **Cloud Architecture (AWS)** and **Container Orchestration (Docker)**.
-- 💬 Ask me about **Full-Stack Development (React/Node), Machine Learning (Python/OpenCV), or API & Database Optimization**.
-- ⚡ Personal philosophy: Consistent, verified engineering over superficial metrics. Every commit should deliver genuine value.
+**Languages:** Python, JavaScript, TypeScript, Java, C++  
+**Frontend and mobile:** React, Next.js, Tailwind CSS, React Native, Flutter  
+**Backend:** Node.js, Express, Flask, REST APIs, Socket.IO  
+**Data and AI:** Pandas, NumPy, scikit-learn, TensorFlow, OpenCV, machine-learning evaluation  
+**Databases:** PostgreSQL, MySQL, MongoDB, Firebase  
+**Tools:** Git, GitHub, Docker, Streamlit, Postman
 
----
+## 💼 Experience and learning
 
-## 🛠️ Technical Stack & Skills
+- **Software Developer Intern — Innovation House Technologies (May–June 2025):** Backend/database-related development, testing and documentation.
+- **AI/ML internship (May–July 2026):** Worked with Python and the ML/data-science ecosystem.
+- **AI training — Acmegrade (January–February 2025).**
+- **Education:** B.Tech Computer Engineering, NMIMS Indore; expected graduation in 2027.
 
-### 💻 Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+## 🔎 What I'm exploring
 
-### 🌐 Frontend & Mobile Development
-![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+Full-stack system design, responsible model evaluation, applied cybersecurity, quantitative research and practical automation.
 
-### ⚙️ Backend, Frameworks & APIs
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+## 📫 Contact
 
-### 🤖 Machine Learning & Computer Vision
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-
-### 🗄️ Databases & Data Systems
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-
-### 🛠️ Developer Tools & DevOps
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+- [LinkedIn](https://www.linkedin.com/in/vishal-singh-441051348/)
+- [GitHub repositories](https://github.com/Viishall31?tab=repositories)
+- [Email](mailto:vishalsingh312005@gmail.com)
 
 ---
 
-## 🌟 Featured Projects
-
-### 📈 [NexTrade](https://github.com/Viishall31/NexTrade)
-*Nifty 50 Market-Regime Classification & Quantitative Strategy Dashboard*
-- Researched and implemented regime detection using Hidden Markov Models (HMM) and technical indicators (ATR, ADX).
-- Developed automated backtesting pipelines evaluating risk-adjusted returns and dynamic trade management.
-- Built an interactive Streamlit exploration analytics dashboard with comprehensive unit test coverage.
-- **Tech Stack:** Python, Streamlit, Scikit-Learn, Pandas, NumPy, PyTest
-
-### 🌍 [AQI Guardian](https://github.com/Viishall31/AQI-Guardian-AI-Powered-Air-Quality-Prediction-System)
-*AI-Powered Air Quality Index Prediction & Health Advisory System*
-- Full-stack machine learning application predicting AQI sub-indices using real-world CPCB India monitoring methodology.
-- Integrated multi-pollutant sensor processing ($PM_{2.5}$, $PM_{10}$, $NO_2$, $SO_2$, $CO$) with gradient-boosted forecasting models.
-- **Tech Stack:** Python, Flask, CatBoost, Scikit-Learn, REST APIs
-
-### ⚡ [Crypto Price Tracker](https://github.com/Viishall31/crypto-price-tracker)
-*Real-Time Cryptocurrency Analytics Platform*
-- Real-time digital currency tracker featuring simulated WebSocket live price feeds, dark/light theme switching, and local state persistence.
-- Built with a performant Redux Toolkit slice architecture, Reselect memoized selectors, and a responsive Tailwind CSS interface.
-- **Tech Stack:** React.js, Redux Toolkit, Tailwind CSS, JavaScript (ES6+)
-
-### 🤝 [Karuna Darpan NGO App](https://github.com/Viishall31/Karuna-Darpan-NGO-APP)
-*Cross-Platform Community Outreach & Humanitarian Platform*
-- Engineered a cross-platform mobile application facilitating humanitarian outreach and donation drives.
-- **Tech Stack:** Flutter, Dart, Firebase, Cloud Firestore
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Viishall31&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" height="165" alt="Vishal's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viishall31&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Viishall31&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-## 📅 Structured Engineering Cadence
-
-| Day | Focus Area | Core Stack |
-| :--- | :--- | :--- |
-| **Monday** | Frontend & UI Systems | React.js, TypeScript, Component Architecture |
-| **Tuesday** | Machine Learning & Computer Vision | Python, OpenCV, Streamlit, Scikit-Learn |
-| **Wednesday** | Backend & API Engineering | Node.js, Express, REST Validation, Middleware |
-| **Thursday** | Data Structures & Algorithms | Java, C++, Algorithmic Problem Solving |
-| **Friday** | Database Engineering | PostgreSQL, MySQL, MongoDB, Query Optimization |
-| **Saturday** | Full-Stack Integration & Mobile | Cross-Platform Systems, Flutter, React Native |
-| **Sunday** | Code Quality & Documentation | Test Suites, CI/CD, Documentation, Refactoring |
-
----
-
-## 📬 Connect With Me
-
-- **LinkedIn:** [linkedin.com/in/vishal-singh-441051348](https://www.linkedin.com/in/vishal-singh-441051348/)
-- **GitHub:** [github.com/Viishall31](https://github.com/Viishall31)
-- **Email:** [vishalsingh312005@gmail.com](mailto:vishalsingh312005@gmail.com)
-
-<div align="center">
-  <sub>Engineered with precision and maintained via automated CI/CD best practices.</sub>
-</div>
+*I prefer documented, testable projects and meaningful contributions over artificial activity metrics.*
